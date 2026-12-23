@@ -168,6 +168,19 @@ html{scroll-padding-top:70px}
  .top nav a{padding:9px 12px;font-size:14px;text-align:center}
  html{scroll-padding-top:70px}
 }
+
+.contact,.contact{background:none;border:0;padding-block:40px 28px;text-align:start}
+.ccard{max-width:520px;margin-inline:auto;background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:24px 20px 8px}
+.ccard h2{font-size:21px;margin:0 0 12px;text-align:center;color:#fff}
+.ccard ul{list-style:none;margin:0;padding:0}
+.ccard li{border-top:1px solid var(--line)}
+.ccard a{display:flex;align-items:center;gap:12px;padding:12px 4px;min-height:48px;text-decoration:none;color:var(--ink)}
+.ccard span{color:var(--muted);font-size:13px;min-width:56px}
+.ccard bdi{margin-inline-start:auto;font-size:14px;overflow-wrap:anywhere;min-width:0}
+.ccard i{flex:none;width:7px;height:7px;border-top:2px solid var(--primary);border-left:2px solid var(--primary);transform:rotate(-45deg)}
+html[dir=ltr] .ccard i{transform:rotate(135deg)}
+.ccard a:hover bdi{color:var(--primary)}
+.contact .copy{text-align:center;margin-top:20px;font-size:12px}
 </style>
 </head>
 <body>
@@ -217,15 +230,7 @@ html{scroll-padding-top:70px}
   <h2 id="h-certs" data-en="My certificates">شهاداتي</h2>
   <ul class="certs"><li><button type="button" class="cb" data-i="0"><b  data-en="Information Technology and AI">تكنولوجيا المعلومات والذكاء الاصطناعي</b><span  data-en="45 hours · Rowad Development &amp; Training · July 2026">45 ساعة · رواد للتطوير والتدريب · يوليو 2026</span><em  data-en="View certificate">عرض الشهادة</em></button></li><li><button type="button" class="cb" data-i="1"><b  data-en="AI + Data Analytics">AI + Data Analytics</b><span  data-en="Seminar · Gulf College · 20 May 2026">ندوة · كلية الخليج · 20 مايو 2026</span><em  data-en="View certificate">عرض الشهادة</em></button></li><li><button type="button" class="cb" data-i="2"><b  data-en="Galfar training">تدريب جلفار</b><span  data-en="4 weeks · IT department · 2025">4 أسابيع · قسم IT · 2025</span><em  data-en="View certificate">عرض الشهادة</em></button></li><li><button type="button" class="cb" data-i="3"><b  data-en="Bank Muscat training">تدريب بنك مسقط</b><span  data-en="6 weeks · praised by the bank · 2024">6 أسابيع · أشاد البنك بالتزامها · 2024</span><em  data-en="View certificate">عرض الشهادة</em></button></li></ul>
 </section>
-<section id="contact" class="contact" aria-labelledby="h-contact"><div class="wrap">
-  <h2 id="h-contact" data-en="Let&#x27;s build something useful together">لنبنِ شيئاً مفيداً معاً</h2>
-  <div class="actions">
-    <a class="btn primary" id="pj" dir="ltr" href="mailto:meeraalmadilwi@gmail.com">meeraalmadilwi@gmail.com</a>
-    <a class="btn" dir="ltr" href="tel:+96899323445">+968 9932 3445</a>
-    <a class="btn" href="https://www.linkedin.com/in/mira-almadilwi-a14652423" target="_blank" rel="noopener">LinkedIn</a>
-  </div>
-  <p class="copy" dir="ltr">© 2026 Mira Al Madilwi</p>
-</div></section>
+<section id="contact" class="contact" aria-labelledby="h-contact"><div class="wrap"><div class="ccard"><h2 id="h-contact" data-en="Let&#x27;s build something useful together">لنبنِ شيئاً مفيداً معاً</h2><ul><li><a href="mailto:meeraalmadilwi@gmail.com" id="pj"><span data-en="Email">البريد</span><bdi dir="ltr">meeraalmadilwi@gmail.com</bdi><i aria-hidden="true"></i></a></li><li><a href="tel:+96899323445"><span data-en="Phone">الهاتف</span><bdi dir="ltr">+968 9932 3445</bdi><i aria-hidden="true"></i></a></li><li><a href="https://www.linkedin.com/in/mira-almadilwi-a14652423" target="_blank" rel="noopener"><span data-en="LinkedIn">لينكدإن</span><bdi dir="ltr">mira-almadilwi</bdi><i aria-hidden="true"></i></a></li></ul></div><p class="copy" dir="ltr">© 2026 Mira Al Madilwi</p></div></section>
 </main>
 
 <div id="lb" class="lb" hidden role="dialog" aria-modal="true">
@@ -265,6 +270,11 @@ document.getElementById("lg").after(b);
 function set(o){n.classList.toggle("open",o);b.setAttribute("aria-expanded",o)}
 b.onclick=function(){set(!n.classList.contains("open"))};n.onclick=function(){set(false)};
 document.addEventListener("keydown",function(e){if(e.key==="Escape")set(false)})})();
+
+(function(){if(!matchMedia("(hover:hover) and (pointer:fine)").matches)return;
+function set(sel,url){var a=document.querySelector(sel);if(a){a.href=url;a.target="_blank";a.rel="noopener"}}
+set('.ccard a[href^="mailto:"]',"https://mail.google.com/mail/?view=cm&fs=1&to=meeraalmadilwi@gmail.com");
+set('.ccard a[href^="tel:"]',"https://wa.me/96899323445")})();
 </script>
 </body>
 </html>
