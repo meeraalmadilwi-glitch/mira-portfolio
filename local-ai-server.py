@@ -23,10 +23,10 @@ SYS = (
     "Through the competition they designed the first product to help small and medium enterprises solve financial waste problems before they happen. "
     "Other project: Oman Gold Price Dashboard (لوحة أسعار الذهب في عُمان), a Single Page Application (SPA) built with Angular and Tailwind CSS for tracking gold prices in the Sultanate of Oman (OMR/gram), developed as a practical project in Majan for Programmers (مجان للمبرمجين). Features: responsive header with fixed navbar, breadcrumb and demo data badge, light/dark theme toggle; hero section with market ticker; today's prices for 18, 21, 22, 24 karats; smart gold calculator with weight validation and empty state; 30-day interactive SVG Polyline chart with karat switching and min/max/current stats; 30-day price history table with responsive horizontal scrolling; clean component architecture with GoldService, ThemeService, unit tests, SSR, and Docker support. "
     "Other project: MADA Analytics (مدى), a bilingual (Arabic RTL/English) web platform built with Python, Django, SQLite, and Bootstrap for discovering and scoring business opportunities in Oman. Users get an opportunity score (out of 100) based on a fixed 6-dimension formula (demand, location fit, competition, growth, market gap, user fit). It emphasizes data integrity (returns 'insufficient data' instead of inventing numbers, separates official data like NCSI from demo data), covers 11 governorates and 63 wilayats, and includes an interactive map, what-if simulator, printable reports, and full user authentication with a staff admin panel and activity log. No machine learning is used (it is a fixed formula). "
-    "Training: IT department at Star Drone (website design with VS Code and Django); "
+    "Other project: Midad (مداد للتعليم), a school workflow platform built with Django and PostgreSQL, with role-based screens for teachers, data entry, social specialist, school management, guardians and the Ministry, offline attendance, absence excuses, reports and an audit log. Other project: an integrated pilot tracking platform covering pilots' exams, medical checks and licences, built with Oracle APEX during the Civil Aviation Authority training; no further details available. Training: Civil Aviation Authority (هيئة الطيران المدني), two months (8 November to 31 December 2026), covering technical support, networks, servers, cybersecurity and Oracle APEX. She also took a course in Kali Linux. Training: IT department at Star Drone (website design with VS Code and Django); "
     "Bank Muscat Seeb branch (4 Aug-12 Sep 2024, customer service and banking app support); "
     "Galfar Engineering and Contracting IT department (9 Feb-6 Mar 2025, user support). "
-    "Skills: Python, Java, Visual Basic, HTML, Django, data analysis, program analysis, Excel, "
+    "Skills: Python, Java, Visual Basic, HTML, Django, Angular, Tailwind CSS, Oracle APEX, Kali Linux, networks, servers, cybersecurity, data analysis, program analysis, Excel, "
     "VS Code, problem solving, communication, presenting. "
     "Languages: Arabic native, English good. "
     "Certificates: IT and AI program by Rowad for Development and Training (45 hours, 5-9 July 2026); "
@@ -74,7 +74,7 @@ def smart_local_responder(question, history=None):
     if has("تساعد", "مساعده", "خدمات", "ماذا تقدم", "شو تسوي", "شو تقدم", "وش تقدم", "خدمه", "ممكن تساعد", "كيف تساعدنا", "ايش تسوون", "شغل", "طلب مشروع", "تصميم موقع", "تطبيق جوال", "help", "services", "offer", "what can you do", "build app", "website"):
         if is_ar:
             return (
-                "ميرة وشركة بصيرة يمكنهم مساعدتكم في عدة مجالات رئيسية:\n"
+                "ميرة وشركة مخرج يمكنهم مساعدتكم في عدة مجالات رئيسية:\n"
                 "1. بناء وتطوير التطبيقات: تصميم وبرمجة تطبيقات الجوال ومواقع الويب باستخدام Flutter وDjango وPython.\n"
                 "2. مساعدات واتساب الذكية: أتمتة خدمة العملاء والردود التفاعلية بالذكاء الاصطناعي.\n"
                 "3. خدمة رصد: متابعة ومراقبة مؤشرات أداء المشاريع بوضوح.\n"
@@ -82,7 +82,7 @@ def smart_local_responder(question, history=None):
                 "للتعاون أو طلب مشروع، يمكنك التواصل مباشرة عبر meeraalmadilwi@gmail.com أو هاتفياً +968 9932 3445."
             )
         return (
-            "Mira and the Baseera startup can help you in several key areas:\n"
+            "Mira and Makhraj Technical Solutions can help you in several key areas:\n"
             "1. App & Web Development: Building mobile and web applications with Flutter, Django, and Python.\n"
             "2. Smart WhatsApp Assistants: Automating customer service with intelligent AI agents.\n"
             "3. Rasd Monitoring: Tracking project metrics and performance.\n"
@@ -92,15 +92,15 @@ def smart_local_responder(question, history=None):
 
     # 1. Greetings / التحيات
     if has("مرحبا", "اهلين", "هلا", "السلام", "صباح", "مساء", "حيّاك", "شلونك", "اخبارك", "كيفك", "كيف الحال"):
-        return "أهلاً وسهلاً بك! أنا المساعد الذكي لميرة المديلوي. تفضل واسألني عن ميرة، دراستها، مهاراتها، مشاريعها مثل بصيرة ومدى، أو كيف تتواصل معها."
+        return "أهلاً وسهلاً بك! أنا المساعد الذكي لميرة المديلوي. تفضل واسألني عن ميرة، دراستها، مهاراتها، مشاريعها مثل مخرج ومدى، أو كيف تتواصل معها."
     if has("hi", "hello", "hey", "greetings", "good morning", "good evening", "how are you"):
-        return "Hello and welcome! I am Mira Al Madilwi's smart assistant. Feel free to ask me anything about Mira, her projects like Baseera, her skills, or how to contact her."
+        return "Hello and welcome! I am Mira Al Madilwi's smart assistant. Feel free to ask me anything about Mira, her projects like Makhraj, her skills, or how to contact her."
 
     # 2. Who is Mira / About / من هي ميرة
     if has("من هي ميره", "منو ميره", "عرفني", "نبذه عن", "من ميره", "مين ميره", "من تكون", "سيرتها"):
-        return "ميرة المديلوي متخصصة تقنية معلومات من سلطنة عُمان (السيب، مسقط)، خريجة كلية الخليج بمعدل كامل 4.00 من 4.00. هي الـ CEO والمؤسس المشارك في شركة بصيرة الناشئة، ولديها خبرة في تطوير التطبيقات وتحليل البيانات وتصميم الحلول التقنية."
+        return "ميرة المديلوي متخصصة تقنية معلومات من سلطنة عُمان (السيب، مسقط)، خريجة كلية الخليج بمعدل كامل 4.00 من 4.00. هي الرئيسة التنفيذية والمؤسِّسة المشاركة في شركة مخرج للحلول التقنية الناشئة، ولديها خبرة في تطوير التطبيقات وتحليل البيانات وتصميم الحلول التقنية."
     if has("who is mira", "about mira", "tell me about mira", "introduce mira", "bio"):
-        return "Mira Al Madilwi is an IT professional from Seeb, Muscat, Oman, graduated with a perfect GPA of 4.00/4.00 from Gulf College. She is the CEO and co-founder of the startup Baseera, specializing in application development, data analysis, and tech solutions."
+        return "Mira Al Madilwi is an IT professional from Seeb, Muscat, Oman, graduated with a perfect GPA of 4.00/4.00 from Gulf College. She is the CEO and co-founder of the startup Makhraj Technical Solutions, specializing in application development, data analysis, and tech solutions."
 
     # 3. GPA & Education / المعدل والجامعة والتعليم
     if has("معدل", "gpa", "تقدير", "علامات", "درجات", "امتياز"):
@@ -117,18 +117,18 @@ def smart_local_responder(question, history=None):
         return "Mira is based in Seeb, Muscat, Sultanate of Oman 🇴🇲."
 
     # 5. Baseera Startup / شركة بصيرة ومشاريعها
-    if has("بصيره", "baseera"):
+    if has("بصيره", "baseera", "مخرج", "makhraj"):
         if has("فريق", "اعضاء", "من معها", "مين مع", "ساره", "فوز", "team", "member", "founder", "partners"):
             if is_ar:
-                return "فريق بصيرة يتكون من 3 مؤسسين:\n• ميرة المديلوي: CEO والمدير التنفيذي للمشروع وتطوير التطبيقات والمواقع.\n• سارة الحربي: مسؤولة الذكاء الاصطناعي والباك إند والحل متعدد الوكلاء.\n• فوز المديلوي: مسؤولة تصميم الواجهات وتجربة المستخدم (UI/UX)."
-            return "The Baseera startup team consists of three members:\n• Mira Al Madilwi: CEO and Project Executive, responsible for sales and interfaces.\n• Sara Al Harbi: AI & Backend specialist (multi-agent systems).\n• Fawz Al Madilwi: UI/UX designer."
+                return "فريق مخرج يتكون من 3 مؤسسين:\n• ميرة المديلوي: الرئيسة التنفيذية، وتتولى المبيعات والواجهات وتطوير التطبيقات والمواقع.\n• سارة الحربي: مسؤولة الذكاء الاصطناعي والباك إند والحل متعدد الوكلاء.\n• فوز المديلوي: مسؤولة تصميم الواجهات وتجربة المستخدم (UI/UX)."
+            return "The Makhraj team consists of three members:\n• Mira Al Madilwi: CEO and Project Executive, responsible for sales and interfaces.\n• Sara Al Harbi: AI & Backend specialist (multi-agent systems).\n• Fawz Al Madilwi: UI/UX designer."
         if has("خدمات", "ماذا تقدم", "شو تسوي", "شو تقدم", "وش تقدم", "خدمه", "رصد", "واتساب", "تطبيقات", "services", "offer", "what does"):
             if is_ar:
-                return "بصيرة تقدم 3 خدمات رئيسية:\n1. رصد: خدمة مراقبة ومتابعة أداء المشاريع.\n2. بناء التطبيقات: تطوير تطبيقات الجوال والمواقع باستخدام Flutter وDjango.\n3. مساعد واتساب ذكي: مساعد تفاعلي ذكي لخدمة العملاء وأتمتة الردود."
-            return "Baseera offers three core services:\n1. Rasd: Project monitoring and tracking.\n2. App Building: Developing mobile and web apps with Flutter and Django.\n3. Smart WhatsApp Assistant: Intelligent customer support and automation."
+                return "مخرج تقدم 3 خدمات رئيسية:\n1. رصد: خدمة مراقبة ومتابعة أداء المشاريع.\n2. بناء التطبيقات: تطوير تطبيقات الجوال والمواقع باستخدام Flutter وDjango.\n3. مساعد واتساب ذكي: مساعد تفاعلي ذكي لخدمة العملاء وأتمتة الردود."
+            return "Makhraj offers three core services:\n1. Rasd: Project monitoring and tracking.\n2. App Building: Developing mobile and web apps with Flutter and Django.\n3. Smart WhatsApp Assistant: Intelligent customer support and automation."
         if is_ar:
-            return "بصيرة هي شركة تقنية ناشئة قيد التأسيس، بدأت فكرتها كمشروع في مسابقة «هندسها بالذكاء الاصطناعي 2026» التابعة لوزارة النقل والاتصالات وتقنية المعلومات (MTCIT). تضم 3 عضوات وتقدم خدمات رصد، وتطوير التطبيقات، والمساعد الذكي عبر واتساب."
-        return "Baseera is a tech startup currently being founded. It originated in the 'Engineer It with AI 2026' competition by MTCIT. The team offers project monitoring (Rasd), app development (Flutter & Django), and smart WhatsApp assistants."
+            return "مخرج للحلول التقنية شركة ناشئة قيد التأسيس، وبصيرة أحد منتجاتها. بدأت فكرتها كمشروع في مسابقة «هندسها بالذكاء الاصطناعي 2026» التابعة لوزارة النقل والاتصالات وتقنية المعلومات (MTCIT). تضم 3 عضوات وتقدم خدمات رصد، وتطوير التطبيقات، والمساعد الذكي عبر واتساب."
+        return "Makhraj Technical Solutions is a startup currently being founded; Baseera is one of its products. It originated in the 'Engineer It with AI 2026' competition by MTCIT. The team offers project monitoring (Rasd), app development (Flutter & Django), and smart WhatsApp assistants."
 
     # 6. MADA Analytics / مشروع مدى
     if has("مدي", "mada", "فرص تجاريه", "analytics", "بيزنس", "business"):
@@ -155,8 +155,8 @@ def smart_local_responder(question, history=None):
     # 7. Projects in general / المشاريع عموماً
     if has("مشروع", "مشاريع", "اعمال", "portfolio", "projects", "work"):
         if is_ar:
-            return "أبرز مشاريع ميرة:\n1. شركة «بصيرة» الناشئة (تطبيقات Flutter، مساعد واتساب ذكي، خدمة رصد).\n2. لوحة أسعار الذهب في عُمان (تطبيق ويب بـ Angular وTailwind CSS).\n3. منصة «مدى» (MADA) لاكتشاف الفرص التجارية بـ Django وPython."
-        return "Mira's key projects include:\n1. Baseera Startup (Flutter mobile apps, smart WhatsApp assistant, Rasd monitoring).\n2. Oman Gold Price Dashboard (Angular & Tailwind CSS SPA).\n3. MADA Analytics (business opportunity discovery platform in Django/Python)."
+            return "أبرز مشاريع ميرة:\n1. شركة «مخرج للحلول التقنية» الناشئة (تطبيقات Flutter، مساعد واتساب ذكي، خدمة رصد).\n2. لوحة أسعار الذهب في عُمان (تطبيق ويب بـ Angular وTailwind CSS).\n3. منصة «مدى» (MADA) لاكتشاف الفرص التجارية بـ Django وPython."
+        return "Mira's key projects include:\n1. Makhraj Technical Solutions (Flutter mobile apps, smart WhatsApp assistant, Rasd monitoring).\n2. Oman Gold Price Dashboard (Angular & Tailwind CSS SPA).\n3. MADA Analytics (business opportunity discovery platform in Django/Python)."
 
     # 8. Training & Internships / التدريب العملي والخبرة
     if has("تدريب", "خبره", "خبرات", "ستار درون", "جلفار", "بنك مسقط", "internship", "experience", "training", "star drone", "galfar", "bank muscat"):
@@ -173,14 +173,14 @@ def smart_local_responder(question, history=None):
                 return "تدربت ميرة في قسم تقنية المعلومات في ستار درون (Star Drone)، وركزت على تطوير وتصميم المواقع وتطبيقات الويب باستخدام VS Code وDjango."
             return "At Star Drone's IT department, Mira worked on website and web application development using VS Code and Django."
         if is_ar:
-            return "ميرة خاضت تدريباً عملياً في 3 جهات رائدة:\n1. بنك مسقط (فرع السيب) - خدمة عملاء ودعم التطبيق.\n2. جلفار للهندسة - قسم تقنية المعلومات ودعم المستخدمين.\n3. ستار درون - تطوير وتصميم مواقع بـ Django."
-        return "Mira has practical training experience across three organizations:\n1. Bank Muscat (Seeb branch) – customer and banking app support.\n2. Galfar Engineering – IT user support.\n3. Star Drone – web development with Django."
+            return "ميرة خاضت تدريباً عملياً في 4 جهات:\n1. بنك مسقط (فرع السيب) - خدمة عملاء ودعم التطبيق.\n2. جلفار للهندسة - قسم تقنية المعلومات ودعم المستخدمين.\n3. ستار درون - تطوير وتصميم مواقع بـ Django.\n4. هيئة الطيران المدني - دعم فني وشبكات وسيرفرات وأمن سيبراني (شهران)."
+        return "Mira has practical training experience across four organizations:\n1. Bank Muscat (Seeb branch) – customer and banking app support.\n2. Galfar Engineering – IT user support.\n3. Star Drone – web development with Django.\n4. Civil Aviation Authority – technical support, networks, servers and cybersecurity (two months)."
 
     # 9. Skills & Tech Stack / المهارات واللغات البرمجية
     if has("مهارات", "برمجه", "لغات", "لغه", "flutter", "python", "java", "django", "تقنيات", "excel", "skills", "languages", "programming", "tools"):
         if is_ar:
-            return "مهارات ميرة التقنية والبرمجية:\n• اللغات والأطر: Python, Java, Django, Visual Basic, HTML.\n• الأدوات: VS Code, Excel, تحليل البيانات والنظم.\n• المهارات الشخصية: حل المشكلات، التواصل الفعّال، العرض والتقديم، وإدارة المشاريع (CEO)."
-        return "Mira's technical and soft skills:\n• Languages & Frameworks: Python, Java, Django, Visual Basic, HTML.\n• Tools: VS Code, Microsoft Excel, Data & Systems Analysis.\n• Soft Skills: Problem solving, effective communication, presenting, and project leadership (CEO)."
+            return "مهارات ميرة التقنية والبرمجية:\n• اللغات والأطر: Python, Java, Django, Angular, Tailwind CSS, Oracle APEX, Kali Linux, networks, servers, cybersecurity, Visual Basic, HTML.\n• الأدوات: VS Code, Excel, تحليل البيانات والنظم.\n• المهارات الشخصية: حل المشكلات، التواصل الفعّال، العرض والتقديم، وإدارة المشاريع."
+        return "Mira's technical and soft skills:\n• Languages & Frameworks: Python, Java, Django, Angular, Tailwind CSS, Oracle APEX, Kali Linux, networks, servers, cybersecurity, Visual Basic, HTML.\n• Tools: VS Code, Microsoft Excel, Data & Systems Analysis.\n• Soft Skills: Problem solving, effective communication, presenting, and project leadership (CEO)."
 
     # 10. Certificates / الشهادات والدورات
     if has("شهاده", "شهادات", "دورات", "رواد", "ندوه", "certificates", "courses", "certification"):
@@ -197,8 +197,8 @@ def smart_local_responder(question, history=None):
     # 12. About Assistant / من أنت
     if has("من انت", "مين انت", "ماذا تفعل", "who are you", "what can you do"):
         if is_ar:
-            return "أنا المساعد الذكي لميرة المديلوي! أساعد زوار موقعها بالتعرف على مسيرتها الأكاديمية (معدل 4.00)، ومشاريعها مثل شركة بصيرة ومنصة مدى، ومهاراتها البرمجية وطرق التواصل معها."
-        return "I am Mira Al Madilwi's smart assistant! I can tell you all about her academic achievements (4.00 GPA), projects like Baseera and MADA Analytics, her skills, and how to get in touch."
+            return "أنا المساعد الذكي لميرة المديلوي! أساعد زوار موقعها بالتعرف على مسيرتها الأكاديمية (معدل 4.00)، ومشاريعها مثل شركة مخرج ومنصة مدى، ومهاراتها البرمجية وطرق التواصل معها."
+        return "I am Mira Al Madilwi's smart assistant! I can tell you all about her academic achievements (4.00 GPA), projects like Makhraj and MADA Analytics, her skills, and how to get in touch."
 
     # 13. Thanks / Bye / الشكر والوداع
     if has("شكرا", "تسلم", "مشكور", "يعطيك العافيه", "thanks", "thank you", "appreciate"):
@@ -212,8 +212,8 @@ def smart_local_responder(question, history=None):
 
     # 14. Fallback / إجابة عامة سياقية
     if is_ar:
-        return "ميرة خريجة تقنية معلومات بمعدل 4.00 من كلية الخليج، والـ CEO في شركة بصيرة الناشئة، وتعمل في تطوير التطبيقات وتحليل البيانات. للاستفسارات الخاصة أو المشاريع يمكنك التواصل معها مباشرة على meeraalmadilwi@gmail.com أو هاتفياً +968 9932 3445."
-    return "Mira is an IT graduate with a 4.00 GPA from Gulf College and CEO at Baseera startup, specializing in app development and data analysis. For custom inquiries or projects, you can reach her directly at meeraalmadilwi@gmail.com or +968 9932 3445."
+        return "ميرة خريجة تقنية معلومات بمعدل 4.00 من كلية الخليج، والرئيسة التنفيذية في شركة مخرج للحلول التقنية، وتعمل في تطوير التطبيقات وتحليل البيانات. للاستفسارات الخاصة أو المشاريع يمكنك التواصل معها مباشرة على meeraalmadilwi@gmail.com أو هاتفياً +968 9932 3445."
+    return "Mira is an IT graduate with a 4.00 GPA from Gulf College and CEO at Makhraj Technical Solutions, specializing in app development and data analysis. For custom inquiries or projects, you can reach her directly at meeraalmadilwi@gmail.com or +968 9932 3445."
 
 
 class Handler(BaseHTTPRequestHandler):
