@@ -116,14 +116,6 @@ def smart_local_responder(question, history=None):
             return "ميرة تقيم في ولاية السيب، محافظة مسقط، سلطنة عُمان 🇴🇲."
         return "Mira is based in Seeb, Muscat, Sultanate of Oman 🇴🇲."
 
-    # 4b. Age / Birth Year / العمر وتاريخ الميلاد
-    if has("عمرها", "كم عمر", "عمر ميره", "عمر ميرة", "سنها", "عندها كم", "مواليد", "سنة ميلاد", "متى ولدت", "تاريخ ميلادها", "كبيرة", "صغيرة", "اعمار"):
-        if is_ar:
-            return "ميرة عمرها 23 سنة، مواليد 2003 🎂."
-        return "Mira is 23 years old, born in 2003 🎂."
-    if has("how old", "age", "birth year", "born", "when was she born", "date of birth", "year born"):
-        return "Mira is 23 years old, born in 2003 🎂."
-
     # 5. Baseera Startup / شركة بصيرة ومشاريعها
     if has("بصيره", "baseera"):
         if has("فريق", "اعضاء", "من معها", "مين مع", "ساره", "فوز", "team", "member", "founder", "partners"):
